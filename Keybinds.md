@@ -1,9 +1,20 @@
 I'll add more context later.
 
 ## Custom keybindings found in nvtrev2
-- **gitsigns**
-    - `<leader>hp` Preview hunk diff
-    - `<leader>hb` Toggle git blame
+- **gitsigns** (For more context, [go to the gitsigns wiki](https://github.com/lewis6991/gitsigns.nvim?tab=readme-ov-file#keymaps)
+    - `<leader>hs` Stage hunk
+    - `<leader>hr` Reset hunk
+    - `<leader>hs` Stage the highlighted section of the hunk
+    - `<leader>hr` Reset the highlighted section of the hunk
+    - `<leader>hS` gitsigns.stage_buffer)
+    - `<leader>hu` gitsigns.undo_stage_hunk)
+    - `<leader>hR` gitsigns.reset_buffer)
+    - `<leader>hp` gitsigns.preview_hunk)
+    - `<leader>hb` View detailed blame of current line
+    - `<leader>tb` View the git blame of the current line
+    - `<leader>hd` View the diff of the file around the current highlighted section
+    - `<leader>hD` I think this lets you edit the diff?
+    - `<leader>td` gitsigns.toggle_deleted)
 
 
 - **nvim-tree**
