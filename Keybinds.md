@@ -1,9 +1,13 @@
 I'll add more context later.
 
 ## Custom keybindings found in nvtrev2
+- **gitsigns**
+    - `<leader>hp` Preview hunk diff
+    - `<leader>hb` Toggle git blame
 
-- **NvimTree**
-    - `ctrl+n` - Toggles nvim tree
+
+- **nvim-tree**
+    - `ctrl+n`  Toggles nvim tree
     - `<leader>n` Opens the nvim tree if it's closed and finds the file you are in
     - `ctrl+t` collapses the nvim tree recursively. 
     - `ctrl+a` toggles auto-width on nvim-tree
