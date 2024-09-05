@@ -6,15 +6,15 @@ I'll add more context later.
     - `<leader>hr` Reset hunk
     - `<leader>hs` Stage the highlighted section of the hunk
     - `<leader>hr` Reset the highlighted section of the hunk
-    - `<leader>hS` gitsigns.stage_buffer)
-    - `<leader>hu` gitsigns.undo_stage_hunk)
-    - `<leader>hR` gitsigns.reset_buffer)
-    - `<leader>hp` gitsigns.preview_hunk)
+    - `<leader>hS` Stage all the hunks in the current buffer
+    - `<leader>hu` Undoes the staging of the hunks in the current buffer
+    - `<leader>hR` Resets all of the changes in the current buffer (git restore essentially)
+    - `<leader>hp` Preview the diff of the current hunk
     - `<leader>hb` View detailed blame of current line
     - `<leader>tb` View the git blame of the current line
-    - `<leader>hd` View the diff of the file around the current highlighted section
-    - `<leader>hD` I think this lets you edit the diff?
-    - `<leader>td` gitsigns.toggle_deleted)
+    - `<leader>hd` Show the vimdiff of the current line
+    - `<leader>hD` Show the vimdiff of the last commit
+    - `<leader>td` Shows deleted lines (toggle on/off)
 
 
 - **nvim-tree**
