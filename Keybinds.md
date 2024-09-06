@@ -31,7 +31,7 @@ I'll add more context later.
     - `bmv` Move marked files!
     - `g?` - When nvim tree is focused, open a legend of all keybindings for nvim tree!
 
-- - **Telescope**
+- **Telescope**
     - `<leader>pf` - telescopes fuzzy file finder. Find any file in your project!
     - `ctrl+p` - telescopes git fuzzy file finder. Find any file in your project that is in git! (Only works in projects w git obv)
     - `<leader>ps` - Grep search your project, (like ctrl + shift + f in vscode or pycharm or somethin')
