@@ -36,6 +36,9 @@ I'll add more context later.
     - `ctrl+p` - telescopes git fuzzy file finder. Find any file in your project that is in git! (Only works in projects w git obv)
     - `<leader>ps` - Grep search your project, (like ctrl + shift + f in vscode or pycharm or somethin')
 
+- **vim-surround**
+    - Honestly you're best off looking at this https://github.com/tpope/vim-surround
+
 - **vimwiki**
     - `<leader>ww` - Open vimwiki!
     - `ctrl+<leader>` - Check a checkbox in vimwiki
