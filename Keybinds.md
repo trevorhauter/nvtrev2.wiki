@@ -16,6 +16,10 @@ I'll add more context later.
     - `<leader>hD` Show the vimdiff of the last commit
     - `<leader>td` Shows deleted lines (toggle on/off)
 
+- **Harpoon**
+    - `<leader>a` "Adds" a file to harpoon (Used for quickly switching between files)
+    - `shift+e` Pulls up the harpoon menu, allowing you to select the file you just added (or others that were added)
+    - `ctrl+h>` Clears the harpoon list
 
 - **nvim-tree**
     - `ctrl+n`  Toggles nvim tree
