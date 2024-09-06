@@ -35,3 +35,12 @@ I'll add more context later.
     - `<leader>pf` - telescopes fuzzy file finder. Find any file in your project!
     - `ctrl+p` - telescopes git fuzzy file finder. Find any file in your project that is in git! (Only works in projects w git obv)
     - `<leader>ps` - Grep search your project, (like ctrl + shift + f in vscode or pycharm or somethin')
+
+- **vimwiki**
+    - `<leader>ww` - Open vimwiki!
+    - `ctrl+<leader>` - Check a checkbox in vimwiki
+    - `tab` - Go to next wiki link
+    - `shift+tab` - Go to previous wiki link
+    - `gll` - Increase the indentation of a list item
+    - `glh` - Decrease the indentation of a list item
+    - `<leader>wr` - Rename current wiki file
