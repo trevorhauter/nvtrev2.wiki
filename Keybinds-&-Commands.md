@@ -1,4 +1,6 @@
-I'll add more context later.
+## Before we get started...
+- Default vim bindings - https://vimsheet.com/
+- Oh yeah, and, `<leader>` = Space Bar
 
 ## Custom keybindings found in nvtrev2
 - **gitsigns** (For more context, [go to the gitsigns wiki](https://github.com/lewis6991/gitsigns.nvim?tab=readme-ov-file#keymaps)
@@ -20,6 +22,17 @@ I'll add more context later.
     - `<leader>a` "Adds" a file to harpoon (Used for quickly switching between files)
     - `shift+e` Pulls up the harpoon menu, allowing you to select the file you just added (or others that were added)
     - `ctrl+h` Clears the harpoon list
+
+- **lsp-zero**
+    - `<Ctrl-y>` Confirms selection.
+    - `<Ctrl-e>` Cancel the completion.
+    - `<Down>` Navigate to the next item on the list.
+    - `<Up>` Navigate to previous item on the list.
+    - `<Ctrl-n>` Go to the next item in the completion menu, or trigger completion menu.
+    - `<Ctrl-p>` Go to the previous item in the completion menu, or trigger completion menu.
+
+- **nerdcommenter**
+    - `<leader>ci` Comments/uncomments the highlighted/current line in vim
 
 - **nvim-tree**
     - `ctrl+n`  Toggles nvim tree
