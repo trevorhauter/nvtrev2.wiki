@@ -3,10 +3,9 @@ DISCLAIMER: I haven't ran through this setup from scratch yet. If you do, any fe
 
 ## Prerequisites
 #### macOS
-- [brew docs](https://brew.sh/)
+- [brew](https://brew.sh/)
 
-
-## 1. Install NeoVim
+# 1. Install NeoVim
 #### Linux
 ```
 sudo apt-get install neovim
@@ -18,13 +17,8 @@ brew install neovim
 ```
 - [Neovim docs [macOS]](https://github.com/neovim/neovim/blob/master/INSTALL.md#homebrew-on-macos-or-linux)
 
-If you don't have brew
-- Install it: https://brew.sh/
-- Or check out my config with more information https://github.com/trevorhauter/macos-config/blob/main/README.md
-
-
-# Clone the repo
-Create a directory for our neovim config, cd into it, and clone this repo there
+# 2. Clone the repo
+Create a directory for nvtrev2, cd into it, and clone this repo there
 ```
 mkdir ~/.config/nvim # This is where the neovim configuration lives by default
 cd ~/.config/nvim
@@ -32,70 +26,59 @@ git clone $URL . # This clones our project into the directory without the projec
 ```
 
 
-# Install NPM (package manager)
-#### MacOS 
+# 3. Install NPM (package manager)
+#### Linux
+```
+???
+```
+- Need to fill this part out.
+#### macOS 
 ```
 brew install node
 ```
-Read more: https://changelog.com/posts/install-node-js-with-homebrew-on-os-x
+- [Read more about node-js with homebrew on mac](https://changelog.com/posts/install-node-js-with-homebrew-on-os-x)
 
 
-# Install es-lint
-#### Linux or MacOS
+# 4. Install es-lint 
+NOTE: This may not be required, as we now handle [eslint with mason](https://github.com/trevorhauter/nvtrev2/blob/dd6d1b4fd10a0b1d1e81094d41de5b4dc2a86919/lua/config/lsp-zero.lua#L39) and that is installed automatically. I am not sure if it will work as desired with the airbnb config. Further testing is required. 
+
+If you want to just install this anyways, it won't cause any harm.
+#### Linux or macOS
 ```
 npm install --save-dev eslint eslint-config-airbnb
 ```
 Read more: 
-- Air bnbs eslint: https://github.com/airbnb/javascript
-- Information on eslints integration with neovim: https://medium.com/@jimeno0/eslint-and-prettier-in-vim-neovim-7e45f85cf8f9
+- [Air bnb javascript style guide](https://github.com/airbnb/javascript)
+- [Read about eslints integration with neovim](https://medium.com/@jimeno0/eslint-and-prettier-in-vim-neovim-7e45f85cf8f9)
 
 
-# Install nerd fonts
+# 5. Install nerd fonts
 #### Linux
 - https://www.nerdfonts.com/font-downloads
 - Linux (Ubuntu specifically)
     - Install nerd font https://www.nerdfonts.com/font-downloads (I used UbuntuMono)
     - https://bytexd.com/how-to-install-nerd-fonts-on-linux/
     - Update your terminal to use the new font!
-#### MacOS
+#### macOS
 ```
 brew install --cask font-ubuntu-mono-nerd-font
 ```
 - NOTE: You can use whatever font you want, but I recommend a mono font (especially if you're using iterm2)
-- Update the font in iterm2 to the newly downloaded font!
 
+You will want to update your terminal to use the newly downloaded font.
 
-# Install ripgrep
-#### MacOs
-```
-brew install ripgrep
-```
+# 6. Install ripgrep
 #### Linux 
 ```
 sudo apt-get install ripgrep
 ```
-Read more: https://github.com/BurntSushi/ripgrep
-
-# Install Packer (package manager)
-#### Linux or MacOs 
+#### macOS
 ```
-git clone --depth 1 https://github.com/wbthomason/packer.nvim\
- ~/.local/share/nvim/site/pack/packer/start/packer.nvim
+brew install ripgrep
 ```
-- Read more: https://github.com/wbthomason/packer.nvim?tab=readme-ov-file#quickstart
-#### NOTE: Packer is no longer maintained. 
-- An issue has been created to migrate away: https://github.com/trevorhauter/nvtrev/issues/8
-- It still works great in the meantime so don't worry!
-
-
-
-# Install the packer plugins 
-```
-# If this command doesn't work as expected, remove `> /dev/null 2&1` to view the full output
-nvim --headless -c 'autocmd User PackerComplete quitall' -c 'PackerSync' > /dev/null 2>&1
-```
+[Learn more about ripgrep](https://github.com/BurntSushi/ripgrep)
           
-# Install black (python autoformatter)
+# 7. Install black (python autoformatter)
 ```
 pip install black # you will need to install python if it isn't already installed
 ```
