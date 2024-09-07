@@ -3,7 +3,7 @@
 - Oh yeah, and, `<leader>` = Space Bar
 
 ## Commands found in nvtrev2
-- `:Lazy` - Brings up lazy menu for installing or updating plugins. If you keep getting bothered about updates on startup, this command is your friend!
+- `:Lazy` - Brings up lazy menu for installing or updating plugins.
 - `:ZenMode` - Enter zen mode and code in peace
 
 ## Custom keybindings found in nvtrev2
