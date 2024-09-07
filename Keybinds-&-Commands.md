@@ -2,6 +2,9 @@
 - Default vim bindings - https://vimsheet.com/
 - Oh yeah, and, `<leader>` = Space Bar
 
+## Commands found in nvtrev2
+- `:ZenMode` - Enter zen mode and code in peace
+
 ## Custom keybindings found in nvtrev2
 - **gitsigns** (For more context, [go to the gitsigns wiki](https://github.com/lewis6991/gitsigns.nvim?tab=readme-ov-file#keymaps)
     - `<leader>hs` Stage hunk
@@ -30,6 +33,7 @@
     - `<Up>` Navigate to previous item on the list.
     - `<Ctrl-n>` Go to the next item in the completion menu, or trigger completion menu.
     - `<Ctrl-p>` Go to the previous item in the completion menu, or trigger completion menu.
+    - `<leader>es` Disable eslint and autoformat on save
 
 - **nerdcommenter**
     - `<leader>ci` Comments/uncomments the highlighted/current line in vim
