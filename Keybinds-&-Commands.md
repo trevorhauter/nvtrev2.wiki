@@ -1,5 +1,5 @@
 ## Before we get started...
-- Default vim bindings - https://vimsheet.com/
+- To view default vim bindings - https://vimsheet.com/
 - Oh yeah, and, `<leader>` = Space Bar
 
 ## Commands found in nvtrev2
