@@ -4,7 +4,6 @@
 
 ## Commands found in nvtrev2
 - `:Lazy` - Brings up lazy menu for installing or updating plugins.
-- `:ZenMode` - Enter zen mode and code in peace
 
 ## Custom keybindings found in nvtrev2
 - **gitsigns** (For more context, [go to the gitsigns wiki](https://github.com/lewis6991/gitsigns.nvim?tab=readme-ov-file#keymaps)
@@ -65,3 +64,6 @@
     - `gll` - Increase the indentation of a list item
     - `glh` - Decrease the indentation of a list item
     - `<leader>wr` - Rename current wiki file
+
+- **zen-mode**
+    - `<leader>ze` - Activate zen mode
