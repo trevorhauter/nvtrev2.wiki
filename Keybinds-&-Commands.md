@@ -7,6 +7,8 @@
 
 ## Custom keybindings found in nvtrev2
 - **gitsigns** (For more context, [go to the gitsigns wiki](https://github.com/lewis6991/gitsigns.nvim?tab=readme-ov-file#keymaps)
+    - `]c` Next hunk
+    - `[c` Prev hunk
     - `<leader>hs` Stage hunk
     - `<leader>hr` Reset hunk
     - `<leader>hs` Stage the highlighted section of the hunk
