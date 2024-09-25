@@ -54,6 +54,7 @@
     - `<leader>pf` - telescopes fuzzy file finder. Find any file in your project!
     - `ctrl+p` - telescopes git fuzzy file finder. Find any file in your project that is in git! (Only works in projects w git obv)
     - `<leader>ps` - Grep search your project, (like ctrl + shift + f in vscode or pycharm or somethin')
+    - `<leader>pg` - In visual mode, grep search your project for the highlighted string
 
 - **vim-surround**
     - Honestly you're best off looking at this https://github.com/tpope/vim-surround
