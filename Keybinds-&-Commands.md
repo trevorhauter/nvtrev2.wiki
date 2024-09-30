@@ -23,6 +23,10 @@
     - `<leader>hD` Show the vimdiff of the last commit
     - `<leader>td` Shows deleted lines (toggle on/off)
 
+- **gitpoal**
+    - `<leader>gp` Open the current file in your browser. If in visual mode, any highlighted lines are included
+    - `<leader>ig` Asks for a github link in the command mode input, once recieved it opens the file specified on the correct branch/commit, and highlights any lines specified in the url.
+
 - **Harpoon**
     - `<leader>a` "Adds" a file to harpoon (Used for quickly switching between files)
     - `shift+e` Pulls up the harpoon menu, allowing you to select the file you just added (or others that were added)
