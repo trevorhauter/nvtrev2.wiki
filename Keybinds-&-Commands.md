@@ -74,3 +74,6 @@
 
 - **zen-mode**
     - `<leader>ze` - Activate zen mode
+
+## Regular vim bindings that are lesser known
+- `dit` - Delete the text inside a pair of html tags
