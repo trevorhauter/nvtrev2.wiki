@@ -57,6 +57,10 @@ Read more:
 - https://www.nerdfonts.com/font-downloads
 - Linux (Ubuntu specifically)
     - Install nerd font https://www.nerdfonts.com/font-downloads (I used UbuntuMono)
+    - Copy the file into your fonts folder
+        - `cp ~Downloads/UbuntuMono.zip ~/.local/share/fonts/`
+        - If the directory doesn't exist... `mkdir ~/.local/share/fonts`
+        - Unzip the file... `unzip ~/.local/share/fonts/UbuntuMono.zip`
     - https://bytexd.com/how-to-install-nerd-fonts-on-linux/
     - Update your terminal to use the new font!
 #### macOS
