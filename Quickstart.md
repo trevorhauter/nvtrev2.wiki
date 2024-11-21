@@ -26,7 +26,7 @@ git clone $URL . # This clones our project into the directory without the projec
 ```
 
 
-# 3. Install NPM (package manager)
+# 3. [optional] Install NPM (package manager)
 #### Linux
 ```
 ???
@@ -39,7 +39,7 @@ brew install node
 - [Read more about node-js with homebrew on mac](https://changelog.com/posts/install-node-js-with-homebrew-on-os-x)
 
 
-# 4. Install es-lint 
+# 4. Install es-lint (requires node)
 NOTE: This may not be required, as we now handle [eslint with mason](https://github.com/trevorhauter/nvtrev2/blob/dd6d1b4fd10a0b1d1e81094d41de5b4dc2a86919/lua/config/lsp-zero.lua#L39) and that is installed automatically. I am not sure if it will work as desired with the airbnb config. Further testing is required. 
 
 If you want to just install this anyways, it won't cause any harm.
@@ -82,7 +82,12 @@ brew install ripgrep
 ```
 [Learn more about ripgrep](https://github.com/BurntSushi/ripgrep)
           
-# 7. Install black (python autoformatter)
+# 7. [optional] Install black (python autoformatter)
 ```
 pip install black # you will need to install python if it isn't already installed
+```
+# 8. [optional] Install StyLua
+#### macOS
+```sh
+brew install stylua
 ```
