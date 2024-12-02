@@ -91,3 +91,8 @@ pip install black # you will need to install python if it isn't already installe
 ```sh
 brew install stylua
 ```
+# 9. [optional] Install clang-format
+#### macOS
+```sh
+brew install clang-format
+```
