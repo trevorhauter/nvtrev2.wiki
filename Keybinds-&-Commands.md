@@ -78,4 +78,8 @@
     - `<leader>ze` Activate zen mode
 
 ## Regular vim bindings that are lesser known
-- `dit` - Delete the text inside a pair of html tags
+- `dit` Delete the text inside a pair of html tags
+- `zc` Close the fold under the cursor.
+- `zo` Open the fold under the cursor.
+- `zM` Close all folds in the buffer.
+- `zR` Open all folds in the buffer.
