@@ -83,3 +83,5 @@
 - `zo` Open the fold under the cursor.
 - `zM` Close all folds in the buffer.
 - `zR` Open all folds in the buffer.
+- `[m` Previous method start
+- `[M` Previous method end
