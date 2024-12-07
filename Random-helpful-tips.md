@@ -1,0 +1,1 @@
+- If your cursor is on a word, simply typing `#` will search for other instances of the word in the current buffer!
