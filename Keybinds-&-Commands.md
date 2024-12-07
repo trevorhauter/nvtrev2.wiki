@@ -3,7 +3,7 @@
 - Oh yeah, and, `<leader>` = Space Bar
 
 ## Commands found in nvtrev2
-- `:Lazy` - Brings up lazy menu for installing or updating plugins.
+- `:Lazy` Brings up lazy menu for installing or updating plugins.
 
 ## Custom keybindings found in nvtrev2
 - **gitsigns** (For more context, [go to the gitsigns wiki](https://github.com/lewis6991/gitsigns.nvim?tab=readme-ov-file#keymaps)
@@ -23,7 +23,7 @@
     - `<leader>hD` Show the vimdiff of the last commit
     - `<leader>td` Shows deleted lines (toggle on/off)
 
-- **gitpoal**
+- **gitportal**
     - `<leader>gp` Open the current file in your browser. If in visual mode, any highlighted lines are included
     - `<leader>ig` Asks for a github link in the command mode input, once recieved it opens the file specified on the correct branch/commit, and highlights any lines specified in the url.
 
@@ -45,34 +45,37 @@
     - `<leader>ci` Comments/uncomments the highlighted/current line in vim
 
 - **nvim-tree**
-    - `ctrl+n`  Toggles nvim tree
+    - `ctrl+n` Toggles nvim tree
     - `<leader>n` Opens the nvim tree if it's closed and finds the file you are in
     - `ctrl+t` collapses the nvim tree recursively. 
     - `shift+i` Show ignored files
     - `m` Mark a file (for an action to be performed on)
     - `bmv` Move marked files!
-    - `g?` - When nvim tree is focused, open a legend of all keybindings for nvim tree!
+    - `g?` When nvim tree is focused, open a legend of all keybindings for nvim tree!
+
+- **nvim-treesitter-context**
+    - `ctrl-a` Toggles treesitter context
 
 - **Telescope**
-    - `<leader>pf` - telescopes fuzzy file finder. Find any file in your project!
-    - `ctrl+p` - telescopes git fuzzy file finder. Find any file in your project that is in git! (Only works in projects w git obv)
-    - `<leader>ps` - Grep search your project, (like ctrl + shift + f in vscode or pycharm or somethin')
-    - `<leader>pg` - In visual mode, grep search your project for the highlighted string
+    - `<leader>pf` telescopes fuzzy file finder. Find any file in your project!
+    - `ctrl+p` telescopes git fuzzy file finder. Find any file in your project that is in git! (Only works in projects w git obv)
+    - `<leader>ps` Grep search your project, (like ctrl + shift + f in vscode or pycharm or somethin')
+    - `<leader>pg` In visual mode, grep search your project for the highlighted string
 
 - **vim-surround**
     - Honestly you're best off looking at this https://github.com/tpope/vim-surround
 
 - **vimwiki**
-    - `<leader>ww` - Open vimwiki!
-    - `ctrl+<leader>` - Check a checkbox in vimwiki
-    - `tab` - Go to next wiki link
-    - `shift+tab` - Go to previous wiki link
-    - `gll` - Increase the indentation of a list item
-    - `glh` - Decrease the indentation of a list item
-    - `<leader>wr` - Rename current wiki file
+    - `<leader>ww` Open vimwiki!
+    - `ctrl+<leader>` Check a checkbox in vimwiki
+    - `tab` Go to next wiki link
+    - `shift+tab` Go to previous wiki link
+    - `gll` Increase the indentation of a list item
+    - `glh` Decrease the indentation of a list item
+    - `<leader>wr` Rename current wiki file
 
 - **zen-mode**
-    - `<leader>ze` - Activate zen mode
+    - `<leader>ze` Activate zen mode
 
 ## Regular vim bindings that are lesser known
 - `dit` - Delete the text inside a pair of html tags
