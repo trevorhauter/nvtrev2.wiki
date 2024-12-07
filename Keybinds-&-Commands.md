@@ -85,6 +85,5 @@
 - `zR` Open all folds in the buffer.
 - `[m` Previous method start
 - `[M` Previous method end
-- `[[` Moves to the prev block of test (think class declaration)
-- `]]` Moves to the next block of text (think class declaration)
-    - Full disclosure for these two commands I can't find ANY documentation around them!
+- `[[` Moves to the previous text object (think class, function)
+- `]]` Moves to the next block of text (think class, function), or to the end of the current one
