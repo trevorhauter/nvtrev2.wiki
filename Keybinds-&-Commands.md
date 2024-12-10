@@ -77,6 +77,14 @@
 - **zen-mode**
     - `<leader>ze` Activate zen mode
 
+- **lsp**
+    - `K` Provides information about the symbol that is highlighted
+    - `gd` Takes you to the _definition_ of the symbol under the cursor
+    - `gD` Takes you to the _declaration_ of the symbol under the cursor
+    - `gr` Lists all references to the symbol in a quickfix or location list
+    - `gI` This jumps to the implementation of the symbol
+    - `ctrl-O` Come back to where you were before you visited function declaration or wherever you went
+
 ## Regular vim bindings that are lesser known
 - `dit` Delete the text inside a pair of html tags
 - `zc` Close the fold under the cursor.
@@ -87,3 +95,4 @@
 - `[M` Previous method end
 - `[[` Moves to the previous text object (think class, function)
 - `]]` Moves to the next block of text (think class, function), or to the end of the current one
+- `J` joins to pieces of text that are highlighted
