@@ -29,7 +29,7 @@
 
 - **Harpoon**
     - `<leader>a` "Adds" a file to harpoon (Used for quickly switching between files)
-    - `shift+e` Pulls up the harpoon menu, allowing you to select the file you just added (or others that were added)
+    - `ctrl+j` Pulls up the harpoon menu, allowing you to select the file you just added (or others that were added)
     - `ctrl+h` Clears the harpoon list
 
 - **lsp-zero**
