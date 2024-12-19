@@ -47,7 +47,7 @@
 - **nvim-tree**
     - `ctrl+n` Toggles nvim tree
     - `<leader>n` Opens the nvim tree if it's closed and finds the file you are in
-    - `ctrl+t` collapses the nvim tree recursively. 
+    - `ctrl+l` collapses the nvim tree recursively. 
     - `shift+i` Show ignored files
     - `m` Mark a file (for an action to be performed on)
     - `bmv` Move marked files!
@@ -61,6 +61,9 @@
     - `ctrl+p` telescopes git fuzzy file finder. Find any file in your project that is in git! (Only works in projects w git obv)
     - `<leader>ps` Grep search your project, (like ctrl + shift + f in vscode or pycharm or somethin')
     - `<leader>pg` In visual mode, grep search your project for the highlighted string
+
+- **Toggleterm**
+    - `<leader>t` opens a terminal right inside neovim!
 
 - **vim-surround**
     - Honestly you're best off looking at this https://github.com/tpope/vim-surround
