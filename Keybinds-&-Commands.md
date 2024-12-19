@@ -63,7 +63,7 @@
     - `<leader>pg` In visual mode, grep search your project for the highlighted string
 
 - **Toggleterm**
-    - `<leader>t` opens a terminal right inside neovim!
+    - `ctrl+g` opens a terminal right inside neovim!
 
 - **vim-surround**
     - Honestly you're best off looking at this https://github.com/tpope/vim-surround
