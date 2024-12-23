@@ -6,6 +6,10 @@
 - `:Lazy` Brings up lazy menu for installing or updating plugins.
 
 ## Custom keybindings found in nvtrev2
+- **general**
+    - `(visual mode) ctrl j` Move the current selected line(s) down
+    - `(visual mode) ctrl k` Move the current selected line(s) up  
+
 - **gitsigns** (For more context, [go to the gitsigns wiki](https://github.com/lewis6991/gitsigns.nvim?tab=readme-ov-file#keymaps)
     - `]c` Next hunk
     - `[c` Prev hunk
