@@ -65,6 +65,8 @@
     - `ctrl+p` telescopes git fuzzy file finder. Find any file in your project that is in git! (Only works in projects w git obv)
     - `<leader>ps` Grep search your project, (like ctrl + shift + f in vscode or pycharm or somethin')
     - `<leader>pg` In visual mode, grep search your project for the highlighted string
+    - `<leader>pt` Toggle telescope ignore patterns
+        - You may place a file named `telescope_ignore` with lua pattern matches on each line indicating directories to ignore in `~/.config/nvim` and this command can toggle the application of those patterns!
 
 - **Toggleterm**
     - `ctrl+g` opens a terminal right inside neovim!
