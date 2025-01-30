@@ -67,6 +67,7 @@
     - `<leader>pg` In visual mode, grep search your project for the highlighted string
     - `<leader>pt` Toggle telescope ignore patterns
         - You may place a file named `telescope_ignore` with lua pattern matches on each line indicating directories to ignore in `~/.config/nvim` and this command can toggle the application of those patterns!
+    - `<leader>pr` Repeat the last search that was searched in telescope
 
 - **Toggleterm**
     - `ctrl+g` opens a terminal right inside neovim!
