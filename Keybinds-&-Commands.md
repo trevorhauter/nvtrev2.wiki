@@ -36,6 +36,10 @@
     - `ctrl+j` Pulls up the harpoon menu, allowing you to select the file you just added (or others that were added)
     - `ctrl+h` Clears the harpoon list
 
+- **leap.nvim**
+    - `s` Initiate a search forward
+    - `S` Initiate a search backwards
+
 - **lsp-zero**
     - `<Ctrl-y>` Confirms selection.
     - `<Ctrl-e>` Cancel the completion.
