@@ -78,7 +78,7 @@
 
 - **vim-surround**
     - Honestly you're best off looking at this https://github.com/tpope/vim-surround
-    - **NOTE**: vim surround bindings `s` & `S` have been rebound for leap.nvim compatibility
+    - **NOTE**: vim surround bindings `s` & `S` have been rebound to `rs` & rS` for leap.nvim compatibility
 
 - **vimwiki**
     - `<leader>ww` Open vimwiki!
