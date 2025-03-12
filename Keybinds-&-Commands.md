@@ -52,6 +52,9 @@
 - **nerdcommenter**
     - `<leader>ci` Comments/uncomments the highlighted/current line in vim
 
+- **nvim-spectre**
+    - `<leader>R` Start a project wide find/replace
+
 - **nvim-tree**
     - `ctrl+n` Toggles nvim tree
     - `<leader>n` Opens the nvim tree if it's closed and finds the file you are in
