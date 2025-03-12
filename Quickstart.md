@@ -80,16 +80,25 @@ brew install ripgrep
 ```
 [Learn more about ripgrep](https://github.com/BurntSushi/ripgrep)
           
-# 7. [optional] Install black (python autoformatter)
+# 7. Install gnu-sed
+#### Linux
+Might not need to do this
+
+#### macOS
+```
+brew install gnu-sed
+```
+
+# 8. [optional] Install black (python autoformatter)
 ```
 pip install black # you will need to install python if it isn't already installed
 ```
-# 8. [optional] Install StyLua
+# 9. [optional] Install StyLua
 #### macOS
 ```sh
 brew install stylua
 ```
-# 9. [optional] Install clang-format
+# 10. [optional] Install clang-format
 #### macOS
 ```sh
 brew install clang-format
