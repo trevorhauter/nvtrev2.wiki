@@ -78,7 +78,7 @@
 
 - **vim-surround**
     - Honestly you're best off looking at this https://github.com/tpope/vim-surround
-    - **NOTE**: vim surround bindings `s` & `S` have been rebound to `rs` & rS` for leap.nvim compatibility
+    - **NOTE**: vim surround bindings `s` & `S` have been rebound to `rs` & `rS` for leap.nvim compatibility
 
 - **vimwiki**
     - `<leader>ww` Open vimwiki!
@@ -111,3 +111,4 @@
 - `[[` Moves to the previous text object (think class, function)
 - `]]` Moves to the next block of text (think class, function), or to the end of the current one
 - `J` joins to pieces of text that are highlighted
+- `ctrl-o` in insert mode allows you to do a motion like `ctrl-o + $` in order to quickly get to the end of the line in insert mode. Can obviously be used with many other key bindings.
