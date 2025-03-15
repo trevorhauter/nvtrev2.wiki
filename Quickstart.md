@@ -40,6 +40,7 @@ brew install node
 
 
 # 4. Install es-lint (requires node)
+UPDATE: Yeah we shouldn't be installing eslint here! The linter language server is installed automatically by the config, but you should really install eslint locally for each project that uses it (I think). So this step will probably be removed. There is also handling for prettier, but I am not showing that here as I don't think we should be installing this globally. 
 If you want to just install this anyways, it won't cause any harm.
 #### Linux or macOS
 ```
