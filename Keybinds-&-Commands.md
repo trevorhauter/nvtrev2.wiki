@@ -101,9 +101,9 @@
     - `gD` Takes you to the _declaration_ of the symbol under the cursor
     - `gr` Lists all references to the symbol in a quickfix or location list
     - `gI` This jumps to the implementation of the symbol
-    - `ctrl-O` Come back to where you were before you visited function declaration or wherever you went
+    - `ctrl-O` Come back to where you were before you visited function declaration or wherever you went (not lsp specific I don't think)
 
-## Regular vim bindings that are lesser known
+## Regular vim bindings that are lesser known (to me)
 - `dit` Delete the text inside a pair of html tags
 - `zc` Close the fold under the cursor.
 - `zo` Open the fold under the cursor.
@@ -115,3 +115,5 @@
 - `]]` Moves to the next block of text (think class, function), or to the end of the current one
 - `J` joins to pieces of text that are highlighted
 - `ctrl-o` in insert mode allows you to do a motion like `ctrl-o + $` in order to quickly get to the end of the line in insert mode. Can obviously be used with many other key bindings.
+- `ctrl-o` in normal mode jumps you back to where you just were
+- `ctrl-i` in normal mode jumps you forward to where you just jumped back from
